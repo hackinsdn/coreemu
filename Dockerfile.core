@@ -1,0 +1,11 @@
+FROM debian:trixie
+
+## CORE
+RUN apt update \
+ && apt install -y git sudo procps ruby ruby-dev build-essential rubygems \
+ && gem install fpm
+
+RUN git clone --branch build/package_debian_13  https://github.com/italovalcy/core.git \
+ && cd core/ \
+ && ./setup.sh \
+ && PATH=$PATH:/root/.local/bin inv build -i debian

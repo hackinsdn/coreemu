@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=CORE Network Emulator
+Exec=/usr/bin/core-gui
+Icon=/opt/core/venv/lib/python3.13/site-packages/core/gui/data/icons/core-icon.png
+Terminal=false
+Type=Application
+Categories=Network;Simulation;
