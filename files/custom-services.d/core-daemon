@@ -1,3 +1,7 @@
 #!/usr/bin/with-contenv bash
 
+# prevent docker from creating the iptables/netfilter forward drop policy
+
+echo -e "{\n\"ip-forward-no-drop\": true\n}" > /etc/docker/daemon.json
+
 exec core-daemon

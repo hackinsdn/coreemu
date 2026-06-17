@@ -1,5 +1,5 @@
 [Desktop Entry]
-Name=CORE Network Emulator
+Name=CORE
 Exec=/usr/bin/core-gui
 Icon=/opt/core/venv/lib/python3.13/site-packages/core/gui/data/icons/core-icon.png
 Terminal=false
